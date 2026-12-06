@@ -1,0 +1,8 @@
+سوّيها | SAWWEEHA studio · credits
+
+- Fonts: Noto Sans Arabic (captions and Arabic signs), SIL Open Font License 1.1 (code/public/fonts/OFL.txt).
+- The base engine (camera solver, character rig, checkers, the 1930s grocery and downtown sets) is adapted from a free
+  animated-shorts starter kit shared by its creator. Everything else is SAWWEEHA's: Arabic timing and captions,
+  the light story, dissolves, the desert / farm / station kit, the Gulf cast and its acts, the measuring tool,
+  the judge, the Windows render menu, the docs and the worked example قصّاص الأثر.
+- Voice of the worked example: ElevenLabs. Music bed: made for the example.
